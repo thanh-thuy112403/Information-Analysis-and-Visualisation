@@ -1,0 +1,24 @@
+station_a,station_b,line,km
+Yio Chu Kang,Ang Mo Kio,North-South Line,1.56
+Ang Mo Kio,Bishan,North-South Line,2.31
+Bishan,Braddell,North-South Line,1.17
+Braddell,Toa Payoh,North-South Line,0.89
+Kallang,Aljunied,East-West Line,1.43
+Aljunied,Paya Lebar,East-West Line,1.20
+Paya Lebar,Eunos,East-West Line,1.15
+Eunos,Kembangan,East-West Line,1.11
+Bishan,Lorong Chuan,Circle Line,1.70
+Lorong Chuan,Serangoon,Circle Line,0.96  
+Serangoon,Bartley,Circle Line,1.37
+Bartley,Tai Seng,Circle Line,1.30
+Tai Seng,MacPherson,Circle Line,1.12
+MacPherson,Paya Lebar,Circle Line,1.03
+Paya Lebar,Dakota,Circle Line,1.31
+Mattar,MacPherson,Downtown Line,0.78
+MacPherson,Ubi,Downtown Line,1.15
+Ubi,Kaki Bukit,Downtown Line,1.22
+Kaki Bukit,Bedok North,Downtown Line,1.12
+Woodleigh,Serangoon,North East Line,1.28
+Serangoon,Kovan,North East Line,1.77
+Kovan,Hougang,North East Line,1.56
+Hougang,Buangkok,North East Line,1.30
